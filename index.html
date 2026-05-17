@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+        
+        input {
+            padding: 10px;
+            width: 250px;
+        }
+        
+        button {
+            padding: 10px;
+            margin-left: 5px;
+            cursor: pointer;
+        }
+        
+        .task {
+            margin-top: 10px;
+            padding: 10px;
+            background: #f2f2f2;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+    </style>
+</head>
+
+<body>
+    <h2>To-Do List App</h2>
+
+    <input type="text" id="taskInput" placeholder="Enter task">
+    <button onclick="addTask()">Add</button>
+
+    <div id="taskList"></div>
+
+
+    <hr>
+    <hr>
+
+    <h2>Color Palette Generator</h2>
+
+    <button onclick="generatePalette()">Generate Colors</button>
+
+    <div class="palette" id="palette"></div>
+
+
+
+    <hr>
+    <hr>
+
+
+    <h2>Dynamic Table Generator</h2>
+
+    <button onclick="createTable()">Generate Table</button>
+
+    <div id="tableContainer"></div>
+
+    <script src="script.js"></script>
+
+    <button onclick="addData()">Add Data</button>
+
+
+
+
+
+</body>
+
+</html>
+<script src="design.js"></script>
+</body>
+
+</html>
